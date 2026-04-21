@@ -1,0 +1,59 @@
+# Flutter/Dart ビルド成果物
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.iml
+*.g.dart
+*.freezed.dart
+
+# Pub キャッシュ
+.pub-cache/
+.pub/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/google-services.json
+android/app/*.jks
+android/app/*.keystore
+*.apk
+*.aab
+
+# iOS
+ios/Pods/
+ios/Podfile.lock
+ios/.symlinks/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Generated.xcconfig
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# IDE / エディタ
+.idea/
+.vscode/
+*.suo
+*.user
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Claude Code 個人設定
+.claude/settings.local.json
+
+# 機密情報
+*.env
+.env*
+secrets/
+google-services.json
+GoogleService-Info.plist
+
+# テスト・カバレッジ
+coverage/

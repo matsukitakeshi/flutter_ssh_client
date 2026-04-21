@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker compose *)",
+      "Read(//root/.pub-cache/hosted/pub.dev/xterm-4.0.0/lib/src/**)",
+      "Read(//root/.pub-cache/hosted/pub.dev/xterm-4.0.0/**)"
+    ]
+  }
+}

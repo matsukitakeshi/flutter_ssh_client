@@ -1,0 +1,16 @@
+services:
+  flutter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ..:/app
+      - flutter_pub_cache:/root/.pub-cache
+      - android_gradle_cache:/root/.gradle
+    working_dir: /app
+    stdin_open: true
+    tty: true
+
+volumes:
+  flutter_pub_cache:
+  android_gradle_cache:
